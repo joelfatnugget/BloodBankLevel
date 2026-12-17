@@ -2,8 +2,8 @@ Singapore Blood Levels
  Please donate to the Blood Bank if you are able to do so!
 ================================================================================================================================
 
-### Blood Levels (Updated: 16 Dec 2026 19:46:24 GMT+8)
-> Red Cross Singapore official update: 15 Dec 2026
+### Blood Levels (Updated: 17 Dec 2026 13:57:31 GMT+8)
+> Red Cross Singapore official update: 17 Dec 2026
 
 | Blood Type | Level     |
 |------------|-----------|
@@ -13,5 +13,5 @@ Singapore Blood Levels
 | AB+     | Healthy |
 | A-     | Moderate |
 | B-     | Moderate |
-| O-     | Moderate |
+| O-     | Healthy |
 | AB-     | Moderate |
